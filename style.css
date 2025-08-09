@@ -1,0 +1,350 @@
+  body {
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+  }
+
+  .bg-primary-red {
+      background-color: #FF4D4D;
+  }
+
+  .text-primary-red {
+      color: #FF4D4D;
+  }
+
+  .app-button {
+      @apply flex items-center justify-center px-6 py-3 rounded-full text-white font-semibold transition-transform transform hover:scale-105;
+  }
+
+  .app-button img {
+      @apply w-6 h-6 mr-2;
+  }
+
+  .shadow-custom {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .feature-item,
+  .install-step,
+  .testimonial-card {
+      background-color: #ffffff;
+      border-radius: 1rem;
+      padding: 2rem;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease-out;
+  }
+
+  .feature-item:hover,
+  .install-step:hover,
+  .testimonial-card:hover {
+      transform: translateY(-5px);
+  }
+
+  .install-step span {
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1;
+  }
+
+  .hero-section {
+      background-image: url('Group 1171274797.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+  }
+
+  .center-block-image {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 100%;
+      height: auto;
+  }
+
+  .hero-overlay {
+      background-color: rgba(255, 77, 77, 0.9);
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+  }
+
+  .hero-content-wrapper {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+  }
+
+  .hero-content-wrapper h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+  }
+
+  .hero-content-wrapper p {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      max-width: 700px;
+  }
+
+  .hero-phone-mockup {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      margin-top: 2rem;
+  }
+
+  .cta-images {
+      position: relative;
+      width: 300px;
+  }
+
+  .phone {
+      width: 100%;
+      max-width: 240px;
+      position: absolute;
+      transition: all 0.3s ease;
+  }
+
+  .phone-back {
+      left: 40px;
+      top: 40px;
+      transform: scale(0.96);
+  }
+
+  .phone-front {
+      left: 0;
+      top: 0;
+  }
+
+
+  .fonts {
+      font-size: 1rem;
+  }
+
+  .widthset {
+      width: 1000px;
+      height: 1000px;
+  }
+
+  .section-padding {
+      padding: 5rem 0;
+  }
+
+  .section-heading {
+      @apply text-4xl font-bold text-center mb-16;
+  }
+
+  .connection-showcase {
+      @apply flex flex-col lg:flex-row items-center justify-center gap-12 mt-20;
+  }
+
+  .connection-text {
+      @apply text-center lg:text-left lg:w-1/2;
+  }
+
+  .connection-text h2 {
+      @apply text-3xl font-bold text-primary-red mb-4;
+  }
+
+  .connection-text p {
+      @apply text-lg text-gray-700;
+  }
+
+  .connection-images {
+      @apply flex flex-col sm:flex-row gap-8 lg:w-1/2 justify-center;
+  }
+
+  .connection-images img {
+      @apply w-full sm:w-1/2 lg:w-auto max-w-xs rounded-2xl shadow-lg;
+  }
+
+  .cta-section {
+      background-color: #FF4D4D;
+      color: white;
+      @apply py-20 text-center flex flex-col items-center justify-center;
+  }
+
+  .cta-section h2 {
+      @apply text-4xl font-bold mb-4;
+  }
+
+  .cta-section p {
+      @apply text-xl mb-8;
+  }
+
+  .cta-image img {
+      @apply w-full max-w-md rounded-2xl shadow-lg mt-8;
+  }
+
+  footer {
+      @apply bg-gray-900 text-white py-12 text-center;
+  }
+
+  .footer-content h2 {
+      @apply text-3xl font-bold mb-6;
+  }
+
+  .footer-images {
+      @apply flex flex-col sm:flex-row justify-center items-center gap-8 mt-8;
+  }
+
+  .footer-images img {
+      @apply w-full max-w-xs rounded-2xl shadow-lg;
+  }
+          .neumorphic-button-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%; 
+        }
+
+        .neumorphic-button {
+      background-color: #ffffff;
+            border-radius: 10px; 
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #ff6347;
+            text-decoration: none;
+            cursor: pointer;
+            outline: none;
+            border: none; 
+            transition: all 0.2s ease-in-out; 
+            
+
+            box-shadow: 6px 6px 12px #bebebe, 
+                        -6px -6px 12px #ffffff; 
+        }
+
+        .neumorphic-button:hover {
+            box-shadow: 3px 3px 6px  #ffffff, 
+                        -3px -3px 6px #ffffff;
+            transform: translateY(1px);
+        }
+
+        .neumorphic-button:active {
+            box-shadow: inset 2px 2px 5px #ffffff,
+                        inset -2px -2px 5px #ffffff;
+            transform: translateY(2px); 
+            color: #c74c38; 
+        }
+        .image-set{
+            width: 150px;
+        }
+        .image-setup {
+            height: 300px;
+            width: 400px;
+            margin-top: 200px;
+
+        }
+
+        .widthset{
+            height: 300px;
+            width: 400px;
+            margin-top: 550px;
+                }
+
+
+
+
+  @media (max-width: 1024px) {
+      .hero-content-wrapper h1 {
+          font-size: 2.8rem;
+      }
+
+      .hero-content-wrapper p {
+          font-size: 1.1rem;
+      }
+
+      .section-heading {
+          font-size: 2.5rem;
+      }ei
+
+      .connection-showcase {
+          flex-direction: column;
+      }
+
+      .connection-text,
+      .connection-images {
+          width: 100%;
+      }
+  }
+
+  @media (max-width: 768px) {
+      .hero-content-wrapper h1 {
+          font-size: 2.2rem;
+      }
+
+      .hero-content-wrapper p {
+          font-size: 1rem;
+      }
+
+      .section-heading {
+          font-size: 2rem;
+      }
+
+      .feature-grid,
+      .install-steps,
+      .testimonial-grid {
+          grid-template-columns: 1fr;
+      }
+
+      .connection-images img {
+          max-width: 80%;
+      }
+
+      .cta-section h2 {
+          font-size: 2.5rem;
+      }
+
+      .cta-image img {
+          max-width: 80%;
+      }
+
+      .footer-images {
+          flex-direction: column;
+      }
+
+      .footer-images img {
+          max-width: 60%;
+      }
+  }
+
+  @media (max-width: 480px) {
+      .hero-content-wrapper h1 {
+          font-size: 1.8rem;
+      }
+
+      .hero-content-wrapper p {
+          font-size: 0.9rem;
+      }
+
+      .section-heading {
+          font-size: 1.8rem;
+      }
+
+      .app-button {
+          padding: 0.75rem 1.25rem;
+          font-size: 0.9rem;
+      }
+
+      .app-button img {
+          width: 1.25rem;
+          height: 1.25rem;
+      }
+  }
